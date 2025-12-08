@@ -16,7 +16,7 @@ const closePreviewBtn = document.getElementById('closePreviewBtn');
 let localDataUrl = null;
 let streamRef = null;
 let inactivityTimer = null;
-const INACTIVITY_TIMEOUT = 30000; // 30 seconds
+const INACTIVITY_TIMEOUT = 50000; // 30 seconds
 
 // Reset inactivity timer
 function resetInactivityTimer() {
@@ -164,7 +164,7 @@ uploadBtn.addEventListener('click', async () => {
         
         resultPanel.appendChild(qr.canvas);
 
-        statusEl.textContent = "✅ QR generated! Auto-closing in 30 seconds if no interaction.";
+        statusEl.textContent = "✅ QR generated! Auto-closing in 50 seconds if no interaction.";
         uploadBtn.disabled = false;
 
         // Start inactivity timer
